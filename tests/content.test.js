@@ -8,7 +8,7 @@ test('all visible content has both languages and valid answer keys',()=>{
  assert.deepEqual(Object.keys(ui.kk).sort(),Object.keys(ui.ru).sort());
  for(const dictionary of Object.values(ui)) for(const text of Object.values(dictionary)) assert.ok(typeof text==='string'&&text.trim());
  const bilingual=value=>{for(const lang of ['kk','ru'])assert.ok(typeof value[lang]==='string'&&value[lang].trim());};
- assert.equal(games.length,13);assert.equal(new Set(games.map(g=>g.id)).size,13);
+ assert.equal(games.length,72);assert.equal(new Set(games.map(g=>g.id)).size,72);
  games.forEach(g=>bilingual(g.title));
  assert.equal(stages.length,5);assert.equal(recap.length,5);
  assert.equal(stages.flatMap(s=>s.cards).length,18);

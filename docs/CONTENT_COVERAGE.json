@@ -7,7 +7,7 @@
       "title": "Действия при ЧС (есть)",
       "targetEngine": "M01",
       "age": "4–7",
-      "status": "existing-game-needs-engine-adapter",
+      "status": "playable-custom",
       "source": "MASTER:F"
     },
     {
@@ -16,7 +16,7 @@
       "title": "Профессии (есть)",
       "targetEngine": "M02",
       "age": "4–7",
-      "status": "existing-game-needs-engine-adapter",
+      "status": "playable-custom",
       "source": "MASTER:F"
     },
     {
@@ -25,7 +25,7 @@
       "title": "Устройство юрты (есть)",
       "targetEngine": "M03",
       "age": "4–7",
-      "status": "existing-game-needs-engine-adapter",
+      "status": "playable-custom",
       "source": "MASTER:F"
     },
     {
@@ -34,7 +34,7 @@
       "title": "Цвета",
       "targetEngine": "M04",
       "age": "3–4",
-      "status": "planned",
+      "status": "playable",
       "source": "MASTER:F"
     },
     {
@@ -43,7 +43,7 @@
       "title": "Найди пару",
       "targetEngine": "M05",
       "age": "3–5",
-      "status": "planned",
+      "status": "playable",
       "source": "MASTER:F"
     },
     {
@@ -52,7 +52,7 @@
       "title": "Домашние и дикие животные",
       "targetEngine": "M06",
       "age": "4–5",
-      "status": "planned",
+      "status": "playable",
       "source": "MASTER:F"
     },
     {
@@ -61,7 +61,7 @@
       "title": "Собери картинку",
       "targetEngine": "M07",
       "age": "3–7",
-      "status": "planned",
+      "status": "playable",
       "source": "MASTER:F"
     },
     {
@@ -70,7 +70,7 @@
       "title": "Учимся считать",
       "targetEngine": "M08",
       "age": "3–6",
-      "status": "planned",
+      "status": "playable",
       "source": "MASTER:F"
     },
     {
@@ -79,7 +79,7 @@
       "title": "Продолжи ряд",
       "targetEngine": "M09",
       "age": "4–7",
-      "status": "planned",
+      "status": "playable",
       "source": "MASTER:F"
     },
     {
@@ -88,7 +88,7 @@
       "title": "Волшебные карточки",
       "targetEngine": "M10",
       "age": "4–7",
-      "status": "planned",
+      "status": "playable",
       "source": "MASTER:F"
     },
     {
@@ -97,7 +97,7 @@
       "title": "Мой день",
       "targetEngine": "M11",
       "age": "3–6",
-      "status": "planned",
+      "status": "playable",
       "source": "MASTER:F"
     },
     {
@@ -106,7 +106,7 @@
       "title": "Что изменилось?",
       "targetEngine": "M12",
       "age": "4–7",
-      "status": "planned",
+      "status": "playable",
       "source": "MASTER:F"
     },
     {
@@ -115,7 +115,7 @@
       "title": "Где находится предмет?",
       "targetEngine": "M13",
       "age": "3–6",
-      "status": "planned",
+      "status": "playable",
       "source": "MASTER:F"
     },
     {
@@ -124,7 +124,7 @@
       "title": "Найди дорогу",
       "targetEngine": "M14",
       "age": "4–7",
-      "status": "planned",
+      "status": "playable",
       "source": "MASTER:F"
     },
     {
@@ -133,7 +133,7 @@
       "title": "Что произойдёт?",
       "targetEngine": "M15",
       "age": "5–7",
-      "status": "planned",
+      "status": "playable",
       "source": "MASTER:F"
     },
     {
@@ -142,7 +142,7 @@
       "title": "Геометрические фигуры",
       "targetEngine": "M04",
       "age": "3–5",
-      "status": "planned",
+      "status": "playable",
       "source": "MASTER:F"
     },
     {
@@ -151,7 +151,7 @@
       "title": "Животные",
       "targetEngine": "M04",
       "age": "3–5",
-      "status": "planned",
+      "status": "playable",
       "source": "MASTER:F"
     },
     {
@@ -160,7 +160,7 @@
       "title": "Национальные блюда",
       "targetEngine": "M06",
       "age": "4–6",
-      "status": "planned",
+      "status": "playable",
       "source": "MASTER:F"
     },
     {
@@ -169,7 +169,7 @@
       "title": "Времена года",
       "targetEngine": "M05",
       "age": "3–6",
-      "status": "planned",
+      "status": "playable",
       "source": "MASTER:F"
     },
     {
@@ -178,7 +178,7 @@
       "title": "Домашние и дикие птицы",
       "targetEngine": "M06",
       "age": "4–6",
-      "status": "planned",
+      "status": "playable",
       "source": "MASTER:F"
     },
     {
@@ -187,7 +187,7 @@
       "title": "Большой и маленький",
       "targetEngine": "M04",
       "age": "3–4",
-      "status": "planned",
+      "status": "playable",
       "source": "MASTER:F"
     },
     {
@@ -196,7 +196,7 @@
       "title": "Высокий и низкий",
       "targetEngine": "M04",
       "age": "3–5",
-      "status": "planned",
+      "status": "playable",
       "source": "MASTER:F"
     },
     {
@@ -205,7 +205,7 @@
       "title": "Оттенки цветов",
       "targetEngine": "M06",
       "age": "4–6",
-      "status": "planned",
+      "status": "playable",
       "source": "MASTER:F"
     },
     {
@@ -214,7 +214,7 @@
       "title": "Найди одинаковую текстуру",
       "targetEngine": "M05",
       "age": "4–6",
-      "status": "planned",
+      "status": "playable",
       "source": "MASTER:F"
     },
     {
@@ -223,7 +223,7 @@
       "title": "Геометрия вокруг нас",
       "targetEngine": "M04",
       "age": "4–6",
-      "status": "planned",
+      "status": "playable",
       "source": "MASTER:F"
     },
     {
@@ -232,7 +232,7 @@
       "title": "Силуэты и контуры",
       "targetEngine": "M05",
       "age": "3–6",
-      "status": "planned",
+      "status": "playable",
       "source": "MASTER:F"
     },
     {
@@ -241,7 +241,7 @@
       "title": "Где больше, где меньше?",
       "targetEngine": "M08",
       "age": "4–6",
-      "status": "planned",
+      "status": "playable",
       "source": "MASTER:F"
     },
     {
@@ -250,7 +250,7 @@
       "title": "Число и количество",
       "targetEngine": "M05",
       "age": "4–6",
-      "status": "planned",
+      "status": "playable",
       "source": "MASTER:F"
     },
     {
@@ -259,7 +259,7 @@
       "title": "Соседи числа",
       "targetEngine": "M09",
       "age": "5–7",
-      "status": "planned",
+      "status": "playable",
       "source": "MASTER:F"
     },
     {
@@ -268,7 +268,7 @@
       "title": "Сложение с картинками",
       "targetEngine": "M08",
       "age": "5–7",
-      "status": "planned",
+      "status": "playable",
       "source": "MASTER:F"
     },
     {
@@ -277,7 +277,7 @@
       "title": "Сравни по длине",
       "targetEngine": "M06",
       "age": "4–6",
-      "status": "planned",
+      "status": "playable",
       "source": "MASTER:F"
     },
     {
@@ -286,7 +286,7 @@
       "title": "Маршрут по стрелкам",
       "targetEngine": "M14",
       "age": "5–7",
-      "status": "planned",
+      "status": "playable",
       "source": "MASTER:F"
     },
     {
@@ -295,7 +295,7 @@
       "title": "Моя семья",
       "targetEngine": "M04",
       "age": "3–5",
-      "status": "planned",
+      "status": "playable",
       "source": "MASTER:F"
     },
     {
@@ -304,7 +304,7 @@
       "title": "Кто что делает?",
       "targetEngine": "M05",
       "age": "3–6",
-      "status": "planned",
+      "status": "playable",
       "source": "MASTER:F"
     },
     {
@@ -313,7 +313,7 @@
       "title": "Кто где живёт?",
       "targetEngine": "M05",
       "age": "3–6",
-      "status": "planned",
+      "status": "playable",
       "source": "MASTER:F"
     },
     {
@@ -322,7 +322,7 @@
       "title": "Слушай и показывай",
       "targetEngine": "M04",
       "age": "3–5",
-      "status": "planned",
+      "status": "playable",
       "source": "MASTER:F"
     },
     {
@@ -331,7 +331,7 @@
       "title": "Слова-противоположности",
       "targetEngine": "M05",
       "age": "4–7",
-      "status": "planned",
+      "status": "playable",
       "source": "MASTER:F"
     },
     {
@@ -340,7 +340,7 @@
       "title": "Один и много",
       "targetEngine": "M04",
       "age": "4–6",
-      "status": "planned",
+      "status": "playable",
       "source": "MASTER:F"
     },
     {
@@ -349,7 +349,7 @@
       "title": "Предлоги: на, под, за, перед",
       "targetEngine": "M13",
       "age": "4–7",
-      "status": "planned",
+      "status": "playable",
       "source": "MASTER:F"
     },
     {
@@ -358,7 +358,7 @@
       "title": "Узнай звук",
       "targetEngine": "M04",
       "age": "3–6",
-      "status": "planned",
+      "status": "playable",
       "source": "MASTER:F"
     },
     {
@@ -367,7 +367,7 @@
       "title": "Первый звук слова",
       "targetEngine": "M04",
       "age": "5–7",
-      "status": "planned",
+      "status": "playable",
       "source": "MASTER:F"
     },
     {
@@ -376,7 +376,7 @@
       "title": "Составь рассказ по картинкам",
       "targetEngine": "M11",
       "age": "5–7",
-      "status": "planned",
+      "status": "playable",
       "source": "MASTER:F"
     },
     {
@@ -385,7 +385,7 @@
       "title": "Вежливые слова",
       "targetEngine": "M01",
       "age": "4–7",
-      "status": "planned",
+      "status": "playable",
       "source": "MASTER:F"
     },
     {
@@ -394,7 +394,7 @@
       "title": "Что исчезло?",
       "targetEngine": "M12",
       "age": "4–6",
-      "status": "planned",
+      "status": "playable",
       "source": "MASTER:F"
     },
     {
@@ -403,7 +403,7 @@
       "title": "Запомни последовательность",
       "targetEngine": "M11",
       "age": "4–7",
-      "status": "planned",
+      "status": "playable",
       "source": "MASTER:F"
     },
     {
@@ -412,7 +412,7 @@
       "title": "Найди подходящую тень",
       "targetEngine": "M05",
       "age": "3–6",
-      "status": "planned",
+      "status": "playable",
       "source": "MASTER:F"
     },
     {
@@ -421,7 +421,7 @@
       "title": "Кто спрятался?",
       "targetEngine": "M12",
       "age": "3–6",
-      "status": "planned",
+      "status": "playable",
       "source": "MASTER:F"
     },
     {
@@ -430,7 +430,7 @@
       "title": "Найди отличия",
       "targetEngine": "M12",
       "age": "5–7",
-      "status": "planned",
+      "status": "playable",
       "source": "MASTER:F"
     },
     {
@@ -439,7 +439,7 @@
       "title": "Погода и одежда",
       "targetEngine": "M06",
       "age": "3–6",
-      "status": "planned",
+      "status": "playable",
       "source": "MASTER:F"
     },
     {
@@ -448,7 +448,7 @@
       "title": "Как растёт растение?",
       "targetEngine": "M15",
       "age": "4–7",
-      "status": "planned",
+      "status": "playable",
       "source": "MASTER:F"
     },
     {
@@ -457,7 +457,7 @@
       "title": "Путешествие по городу",
       "targetEngine": "M02",
       "age": "4–7",
-      "status": "planned",
+      "status": "playable",
       "source": "MASTER:F"
     },
     {
@@ -466,7 +466,7 @@
       "title": "Морские обитатели",
       "targetEngine": "M04",
       "age": "3–6",
-      "status": "planned",
+      "status": "playable",
       "source": "MASTER:F"
     },
     {
@@ -475,7 +475,7 @@
       "title": "Береги природу",
       "targetEngine": "M06",
       "age": "4–7",
-      "status": "planned",
+      "status": "playable",
       "source": "MASTER:F"
     },
     {
@@ -484,7 +484,7 @@
       "title": "Узнай эмоцию",
       "targetEngine": "M04",
       "age": "3–6",
-      "status": "planned",
+      "status": "playable",
       "source": "MASTER:F"
     },
     {
@@ -493,7 +493,7 @@
       "title": "Правила дорожного движения",
       "targetEngine": "M01",
       "age": "4–7",
-      "status": "planned",
+      "status": "playable",
       "source": "MASTER:F"
     },
     {
@@ -502,7 +502,7 @@
       "title": "Гигиена и уход за собой",
       "targetEngine": "M11",
       "age": "3–6",
-      "status": "planned",
+      "status": "playable",
       "source": "MASTER:F"
     },
     {
@@ -511,7 +511,7 @@
       "title": "Учимся дружить и делиться",
       "targetEngine": "M01",
       "age": "4–7",
-      "status": "planned",
+      "status": "playable",
       "source": "MASTER:F"
     },
     {
@@ -520,7 +520,7 @@
       "title": "Безопасность с незнакомыми людьми",
       "targetEngine": "M01",
       "age": "5–7",
-      "status": "planned",
+      "status": "playable",
       "source": "MASTER:F"
     },
     {
@@ -529,7 +529,7 @@
       "title": "Безопасность дома",
       "targetEngine": "M01",
       "age": "4–7",
-      "status": "planned",
+      "status": "playable",
       "source": "MASTER:F"
     },
     {
@@ -538,7 +538,7 @@
       "title": "Собери казахский орнамент",
       "targetEngine": "M07",
       "age": "4–7",
-      "status": "planned",
+      "status": "playable",
       "source": "MASTER:F"
     },
     {
@@ -547,7 +547,7 @@
       "title": "Национальная одежда",
       "targetEngine": "M05",
       "age": "4–7",
-      "status": "planned",
+      "status": "playable",
       "source": "MASTER:F"
     },
     {
@@ -556,7 +556,7 @@
       "title": "Музыкальные инструменты Казахстана",
       "targetEngine": "M04",
       "age": "4–7",
-      "status": "planned",
+      "status": "playable",
       "source": "MASTER:F"
     },
     {
@@ -565,7 +565,7 @@
       "title": "Путешествие по Казахстану",
       "targetEngine": "M02",
       "age": "5–7",
-      "status": "planned",
+      "status": "playable",
       "source": "MASTER:F"
     },
     {
@@ -574,7 +574,7 @@
       "title": "Устройство домбры",
       "targetEngine": "M03",
       "age": "5–7",
-      "status": "planned",
+      "status": "playable",
       "source": "MASTER:F"
     },
     {
@@ -583,7 +583,7 @@
       "title": "Наурыз: традиции праздника",
       "targetEngine": "M11",
       "age": "4–7",
-      "status": "planned",
+      "status": "playable",
       "source": "MASTER:F"
     },
     {
@@ -592,7 +592,7 @@
       "title": "Собери дом из деталей",
       "targetEngine": "M03",
       "age": "4–7",
-      "status": "planned",
+      "status": "playable",
       "source": "MASTER:F"
     },
     {
@@ -601,7 +601,7 @@
       "title": "Продолжи орнамент",
       "targetEngine": "M09",
       "age": "4–7",
-      "status": "planned",
+      "status": "playable",
       "source": "MASTER:F"
     },
     {
@@ -610,7 +610,7 @@
       "title": "Построй волшебный город",
       "targetEngine": "M03",
       "age": "5–7",
-      "status": "planned",
+      "status": "playable",
       "source": "MASTER:F"
     },
     {
@@ -619,7 +619,7 @@
       "title": "Музыкальные ритмы",
       "targetEngine": "M09",
       "age": "4–7",
-      "status": "planned",
+      "status": "playable",
       "source": "MASTER:F"
     },
     {
@@ -628,7 +628,7 @@
       "title": "Укрась комнату",
       "targetEngine": "M03",
       "age": "3–6",
-      "status": "planned",
+      "status": "playable",
       "source": "MASTER:F"
     },
     {
@@ -637,7 +637,7 @@
       "title": "Собери транспорт",
       "targetEngine": "M03",
       "age": "4–7",
-      "status": "planned",
+      "status": "playable",
       "source": "MASTER:F"
     },
     {
@@ -646,7 +646,7 @@
       "title": "Создай свой сад",
       "targetEngine": "M03",
       "age": "4–7",
-      "status": "planned",
+      "status": "playable",
       "source": "MASTER:F"
     }
   ],

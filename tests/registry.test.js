@@ -6,7 +6,8 @@ import {passports} from '../src/content/passports.js';
 test('catalog compatibility and hash routes preserve the three games',()=>{
  assert.equal(games,compatibleCatalog);
  assert.equal(new Set(games.map(g=>g.id)).size,games.length);
- assert.deepEqual(playableGames.map(g=>g.id),['safety','professions','yurt']);
+ assert.equal(playableGames.length,games.length);
+ assert.ok(['safety','professions','yurt'].every(id=>playableGames.some(game=>game.id===id)));
  for(const g of games)assert.equal(routeFromHash('#/'+g.id),g.ready?g.id:'notfound');
  for(const hash of ['','#/'])assert.equal(routeFromHash(hash),'home');
  for(const hash of ['#main-content','#/unknown','#/safety/other'])assert.equal(routeFromHash(hash),'notfound');
