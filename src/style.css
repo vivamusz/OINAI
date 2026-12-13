@@ -11,3 +11,5 @@
 @media(max-width:650px){.hero-right{right:20%;width:24%}.hero-yurt{width:30%;opacity:.8}}
 
 .card-emoji{font-size:64px;line-height:1}.passport-emoji{font-size:72px;line-height:1;width:150px;text-align:center}
+
+.age-band{margin-top:8px}.age-band>h2{margin:14px 8px 8px;font-size:26px}

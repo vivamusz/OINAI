@@ -35,7 +35,7 @@ test('sixty-nine catalog games run on the fifteen engines', () => {
   assert.deepEqual(new Set(library.map(game => game.mechanic)), new Set(Object.keys(MECHANICS)));
   for (const game of library) {
     assert.equal(kindOf(game.mechanic), MECHANICS[game.mechanic].kind);
-    assert.equal(game.rounds.length, 3);
+    assert.equal(game.rounds.length, 8);
     for (const lang of ['kk', 'ru']) assert.ok(game.title[lang].trim() && game.goal[lang].trim());
     win(game);
   }

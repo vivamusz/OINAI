@@ -37,6 +37,7 @@ export const games = legacy.map(([id, color, rect]) => ({
   color,
   ready: true,
   rect,
+  age: byId[id]?.age || (id === 'safety' ? '4–7' : '3–6'),
   mechanic: byId[id]?.mechanic || {safety: 'M01', yurt: 'M03'}[id] || null,
   emoji: byId[id]?.emoji,
 })).concat([{
@@ -45,6 +46,7 @@ export const games = legacy.map(([id, color, rect]) => ({
   color: '#ffe4a8',
   ready: true,
   mechanic: 'M02',
+  age: '4–7',
   image: 'assets/professions/hero-city-map.jpg',
 }]);
 
@@ -55,6 +57,7 @@ const rest = library.filter(game => !legacyIds.has(game.id)).sort((a, b) => a.nu
   ready: true,
   mechanic: game.mechanic,
   emoji: game.emoji,
+  age: game.age,
   number: game.number,
 }));
 const professions = games.pop();
